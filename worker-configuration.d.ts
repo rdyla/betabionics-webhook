@@ -6,6 +6,11 @@ declare namespace Cloudflare {
 		mainModule: typeof import("./src/worker/index");
 	}
 	interface Env {
+		EVENTS_KV: KVNamespace;
+		ZOOM_SECRET_TOKEN: string;
+		ZOOM_ACCOUNT_ID: string;
+		ZOOM_CLIENT_ID: string;
+		ZOOM_CLIENT_SECRET: string;
 	}
 }
 interface Env extends Cloudflare.Env {}
