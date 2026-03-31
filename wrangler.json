@@ -1,6 +1,7 @@
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
 	"name": "betabionics-webhook",
+	"account_id": "521c322a89a17bb69f91f1e65177606e",
 	"main": "./src/worker/index.ts",
 	"compatibility_date": "2025-10-08",
 	"compatibility_flags": ["nodejs_compat"],
@@ -11,5 +12,12 @@
 	"assets": {
 		"directory": "./dist/client",
 		"not_found_handling": "single-page-application"
-	}
+	},
+	"kv_namespaces": [
+		{
+			"binding": "EVENTS_KV",
+			"id": "e109c21dd782402c874108bd0d3c1ede"
+		}
+	],
+	"vars": {}
 }
